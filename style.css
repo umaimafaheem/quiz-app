@@ -1,0 +1,95 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    background-image: url("https://thumbs.dreamstime.com/b/cat-developer-programmer-coding-laptop-eyeglasses-desk-ginger-cat-developer-working-laptop-programmer-feline-coding-409754507.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quiz-box {
+  background: rgb(194, 208, 231);
+  width: 360px;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.quiz-box h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+#question {
+  font-size: 18px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #222;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.option {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #f2f2f2;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s;
+}
+
+.option:hover {
+  background: #66a6ff;
+  color: rgb(15, 10, 10);
+  transform: scale(1.03);
+}
+
+#nextBtn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #333;
+  color: white;
+  cursor: pointer;
+  display: none;
+}
+
+#nextBtn:hover {
+  background: #000;
+}
+
+#score {
+  margin-top: 15px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 16px;
+}
